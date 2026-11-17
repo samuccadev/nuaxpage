@@ -34,12 +34,13 @@ Também buscado como: ERP offline, sistema de gestão sem internet, programa de 
 - **Compras & Fornecedores:** pedidos de compra, importação do XML da NF-e do fornecedor (sem duplicar nota) e cadastro de fornecedores
 - **Etiquetas & Código de Barras (beta):** impressão de etiquetas 50×30 mm com nome, código e código de barras EAN-13 ou CODE128 (sem QR code), seleção de produtos em lote, prévia e cópias por produto, em qualquer impressora com driver do Windows
 - **Ordens de Serviço (OS):** abertura, acompanhamento, encerramento e garantia de OS
-- **Kanban Estratégico:** gestão visual de pedidos e ordens por estágio
+- **Kanban de Tarefas:** quadro de tarefas e serviços da equipe por etapa, com prioridade, responsável e prazo (cartões criados pela equipe, sem vínculo automático com pedidos ou OS)
 - **Clientes & CRM:** cadastro e histórico completo de clientes (módulo interno do ERP)
 - **Controle de Mesas & Comandas:** gestão de mesas e comandas para restaurantes e bares; o garçom lança pedidos pelo celular ou tablet via Wi-Fi
 - **Monitor KDS — Cozinha & Bar:** pedidos em tempo real na tela da cozinha, com alerta sonoro, via rede local
 - **Monitor de Finalizado:** painel de entrega em tempo real
-- **Usuários & Permissões:** perfis (administrador, gerente, vendedor, garçom, cozinheiro) e controle de acesso por módulo
+- **Usuários & Permissões:** perfis (administrador, gerente, vendedor, garçom, cozinheiro) e controle de acesso por módulo; usuários podem ser só do ambiente de teste, só da produção ou dos dois
+- **Ambiente de Teste:** escolhido no login (Teste ou Produção), com faixa amarela; tudo que é feito no teste fica separado dos dados reais; nota fiscal no teste vai para a homologação, sem valor fiscal; o gerente apaga só os dados de teste ou leva registros para a produção. Disponível em qualquer plano (não é o período de avaliação de 30 dias) — recurso do sistema, não conta como módulo
 - **Monitor do Cliente:** segunda tela voltada ao cliente com os itens e o total da venda em tempo real
 - **Notas Fiscais (Beta):** emissão de NFC-e, NF-e e NFS-e a partir da venda, com certificado A1, direto na SEFAZ ou via integradores (Focus NFe, Notaas); cancelamento e DANFE em PDF. Liberado sob consulta. É a única função que exige internet (para transmitir a nota); a venda continua offline
 
@@ -56,8 +57,8 @@ Download das duas edições: https://nuax.com.br/erp/download.html
 ## Planos
 
 - **Grátis:** R$0, para sempre, sem cartão e sem contrato; limitado a 100 clientes e 200 produtos
-- **Base:** R$49,90/mês — clientes, fornecedores, produtos, precificação, vendas, financeiro, relatórios, usuários e compras
-- **Comércio:** R$69,90/mês — tudo do Base + PDV e Caixa
+- **Base:** R$49,90/mês — clientes, fornecedores, produtos, precificação, vendas, financeiro, relatórios, usuários, compras e etiquetas (beta)
+- **Comércio:** R$69,90/mês — tudo do Base + PDV, Caixa, Orçamentos e Pedidos
 - **Assistência:** R$69,90/mês — tudo do Base + Orçamentos, Pedidos, OS e Kanban
 - **Food:** R$89,90/mês — tudo do Base + Comandas, Mesas, Cozinha (KDS), PDV e Caixa
 
@@ -89,6 +90,9 @@ Instalação em 3 passos: https://nuax.com.br/erp/como-funciona.html
 
 ## Perguntas frequentes
 
+**Posso treinar a equipe sem mexer nos dados reais?**
+Sim. No login você escolhe o ambiente Teste ou Produção. Tudo o que é feito no teste fica separado do caixa, do estoque, do financeiro e dos relatórios reais, e uma faixa amarela avisa que você está no teste. Notas fiscais emitidas no teste vão para a homologação da SEFAZ, sem valor fiscal. Depois, o gerente pode apagar só os dados de teste ou levar para a produção o que quiser aproveitar. O ambiente de teste não é o período de avaliação de 30 dias: ele continua disponível depois que você assina, em qualquer plano.
+
 **O NUAX funciona completamente sem internet?**
 Sim, 100%. Vendas, PDV, estoque, financeiro e ordens de serviço funcionam offline sem degradação. A internet é usada só para sincronizar o backup com a nuvem pessoal, verificar atualizações e transmitir notas fiscais (módulo beta).
 
@@ -99,7 +103,7 @@ Não. Os dados ficam no computador ou na rede local do cliente. O backup automá
 Sim. O plano vale para 1 computador. Para usar em vários computadores na mesma rede, instale o NUAX Entreprise (um Servidor e os demais como Terminal) e pague o valor do plano + R$19,90/mês por computador adicional. A ativação em rede é feita pelo suporte.
 
 **Como funciona o período de teste?**
-30 dias completos com todos os módulos, sem cartão de crédito. Após os 30 dias, se não quiser assinar, o acesso volta para o plano Grátis automaticamente — sem perder o acesso nem os dados. Quem assina ativa a licença do plano escolhido.
+30 dias completos com todos os módulos do plano escolhido na instalação (Base, Comércio, Assistência ou Food), sem cartão de crédito. Após os 30 dias, se não quiser assinar, o acesso volta para o plano Grátis automaticamente — sem perder o acesso nem os dados. Quem assina ativa a licença do plano escolhido.
 
 **Funciona no Mac ou Linux?**
 Não. No momento o NUAX ERP é exclusivo para Windows 10 e 11 (64 bits).
@@ -141,6 +145,8 @@ Mais perguntas: https://nuax.com.br/erp/faq.html
 Capturas reais do NUAX ERP (1920×1032, PNG; versão WebP no mesmo caminho com extensão .webp). Toda tela tem o botão de ajuda (?) que abre o painel "Como usar".
 
 - [Painel inicial](https://nuax.com.br/assets/erp/dashboard.png): faturamento do dia e do mês, lucro, desempenho em 30 dias, radar de validades e estoque baixo
+- [Escolha do ambiente](https://nuax.com.br/assets/erp/selecao-ambiente.png): login com a opção Produção ou Teste
+- [Ambiente de teste](https://nuax.com.br/assets/erp/ambiente-teste-logado.png): painel no ambiente de teste, com faixa amarela e dados separados da produção
 - [PDV (frente de caixa)](https://nuax.com.br/assets/erp/pdv.png): venda rápida com PIX QR Code, cartão, dinheiro, fiado e pagamento múltiplo
 - [Vendas](https://nuax.com.br/assets/erp/vendas.png): receita bruta, ticket médio, filtros e situação de pagamento
 - [Estoque e produtos](https://nuax.com.br/assets/erp/produtos.png): estoque mínimo, validade e lote
@@ -163,7 +169,7 @@ Capturas reais do NUAX ERP (1920×1032, PNG; versão WebP no mesmo caminho com e
 - [Compras](https://nuax.com.br/assets/erp/compras.png): compras no período, custo total acumulado e compras aguardando pagamento
 - [Fornecedores](https://nuax.com.br/assets/erp/fornecedores.png): razão social, CNPJ, e-mail, telefone e situação
 - [Nova ordem de serviço](https://nuax.com.br/assets/erp/os_form.png): equipamento, defeito, diagnóstico, peças do estoque, técnico e total
-- [Kanban](https://nuax.com.br/assets/erp/kanban.png): pedidos e ordens organizados por etapa
+- [Kanban](https://nuax.com.br/assets/erp/kanban.png): tarefas e serviços da equipe organizados por etapa
 - [Clientes e CRM](https://nuax.com.br/assets/erp/clientes.png): cadastro e histórico de compras
 - [Comandas](https://nuax.com.br/assets/erp/comandas.png): comandas abertas com lançamento pelo celular do garçom
 - [Configurações do sistema](https://nuax.com.br/assets/erp/dashboard_configuracao.png): logo e dados da empresa, Pix e garantia, impressoras e licença

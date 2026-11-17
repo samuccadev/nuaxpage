@@ -5,11 +5,17 @@
   <!-- Início — NUAX ERP -->
   <url>
     <loc>https://nuax.com.br/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://nuax.com.br/assets/erp/dashboard.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://nuax.com.br/assets/erp/selecao-ambiente.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://nuax.com.br/assets/erp/ambiente-teste-logado.png</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://nuax.com.br/assets/erp/pdv.png</image:loc>
@@ -63,11 +69,17 @@
   <!-- Como Funciona -->
   <url>
     <loc>https://nuax.com.br/erp/como-funciona.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nuax.com.br/assets/erp/dashboard_configuracao.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://nuax.com.br/assets/erp/selecao-ambiente.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://nuax.com.br/assets/erp/ambiente-teste-logado.png</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://nuax.com.br/assets/erp/menuLateralAberto.png</image:loc>

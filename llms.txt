@@ -11,7 +11,8 @@ Os dados ficam no computador do cliente (banco criptografado); a internet é opc
 - **Preço:** por mês, para 1 computador — Base R$49,90, Comércio R$69,90, Assistência R$69,90 e Food R$89,90; em rede (NUAX Entreprise), + R$19,90/mês por computador adicional; plano Grátis para sempre (até 100 clientes e 200 produtos).
 - **Edições:** NUAX Studio (1 computador, instalação simples) e NUAX Entreprise (Servidor + Terminal, para vários computadores na mesma rede local; ativação feita pelo suporte NUAX). As duas são baixadas grátis em https://nuax.com.br/erp/download.html
 - **Promoção de lançamento:** quem assina até 31/12/2026 paga o valor de lançamento para sempre (enquanto a assinatura estiver ativa), sem reajuste.
-- **Teste grátis:** 30 dias com todos os módulos liberados, sem cartão de crédito e sem cadastro em servidor. Após os 30 dias, se não assinar, o acesso volta para o plano Grátis automaticamente, sem perder o acesso nem os dados.
+- **Teste grátis:** 30 dias com todos os módulos do plano escolhido na instalação (Base, Comércio, Assistência ou Food), sem cartão de crédito e sem cadastro em servidor. Após os 30 dias, se não assinar, o acesso volta para o plano Grátis automaticamente, sem perder o acesso nem os dados.
+- **Ambiente de teste:** no login o usuário escolhe Teste ou Produção. O que é feito no teste fica separado do caixa, estoque, financeiro e relatórios reais (faixa amarela na tela); notas fiscais no teste vão para a homologação da SEFAZ, sem valor fiscal. O gerente pode apagar só os dados de teste ou levar registros para a produção. Não é o período de avaliação de 30 dias: continua disponível em qualquer plano. Detalhes: https://nuax.com.br/erp/como-funciona.html#ambiente-teste
 - **Funciona sem internet?** Sim, 100%. Vendas, PDV, estoque, financeiro e OS funcionam offline.
 - **Onde ficam os dados?** Só no computador ou na rede local do cliente; nada passa pelos servidores da NUAX.
 - **Sistema operacional:** Windows 10 ou 11, somente 64 bits. Não roda em Mac ou Linux.
@@ -38,6 +39,8 @@ Os dados ficam no computador do cliente (banco criptografado); a internet é opc
 Capturas reais do NUAX ERP (1920×1032). Todas as telas estão em https://nuax.com.br/erp/modulos.html
 
 - [Painel inicial](https://nuax.com.br/assets/erp/dashboard.png): faturamento do dia e do mês, lucro, desempenho em 30 dias, radar de validades e estoque baixo
+- [Escolha do ambiente](https://nuax.com.br/assets/erp/selecao-ambiente.png): login com a opção Produção ou Teste
+- [Ambiente de teste](https://nuax.com.br/assets/erp/ambiente-teste-logado.png): painel no ambiente de teste, com faixa amarela e dados separados da produção
 - [PDV (frente de caixa)](https://nuax.com.br/assets/erp/pdv.png): venda rápida com PIX QR Code, cartão, dinheiro, fiado e pagamento múltiplo
 - [Vendas](https://nuax.com.br/assets/erp/vendas.png): receita bruta, ticket médio, filtros e situação de pagamento
 - [Estoque e produtos](https://nuax.com.br/assets/erp/produtos.png): estoque mínimo, validade e lote
