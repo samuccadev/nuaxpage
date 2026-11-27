@@ -27,7 +27,7 @@ Também buscado como: ERP offline, sistema de gestão sem internet, programa de 
 - **Frente de Loja (PDV):** caixa rápido, impressão de cupom, PIX com QR Code, cartão, dinheiro, fiado/crediário e pagamento múltiplo, venda por quilo ou metro, item avulso, consulta de preço e atalhos de teclado
 - **Orçamentos:** geração e impressão de orçamentos, convertíveis em pedido ou OS
 - **Precificação (Markup/Margem):** cálculo automático do preço de venda a partir do custo e da margem; preços promocionais temporários
-- **Financeiro — Contas a Pagar e Receber:** fluxo de caixa e saúde financeira em tempo real
+- **Financeiro — Contas a Pagar e Receber:** fluxo de caixa e saúde financeira em tempo real; pagamento de funcionários com adiantamento, salário, horas extras, bônus e comissão automática pelo cadastro do funcionário, com relatório completo impresso em cupom ou A4
 - **Gestão de Caixas:** abertura, operação e fechamento de caixas, com sangria, reforço, senha de gerente e auditoria
 - **Relatórios Inteligentes:** dashboard e relatórios de vendas, produtos, clientes, financeiro, OS e comissão, com exportação CSV, sem internet
 - **Estoque & Produtos — Alertas de Vencimento:** estoque mínimo, validade e lote, aviso de produtos próximos ao vencimento e reposição rápida
@@ -61,6 +61,32 @@ Download das duas edições: https://nuax.com.br/erp/download.html
 - **Comércio:** R$69,90/mês — tudo do Base + PDV, Caixa, Orçamentos e Pedidos
 - **Assistência:** R$69,90/mês — tudo do Base + Orçamentos, Pedidos, OS e Kanban
 - **Food:** R$89,90/mês — tudo do Base + Comandas, Mesas, Cozinha (KDS), PDV e Caixa
+
+**Planos por período (pagos à vista):**
+
+| Plano | Mensal | Trimestral | Semestral | Anual |
+|---|---|---|---|---|
+| Base | R$49,90 | R$139,90 | R$269,90 | R$499,00 |
+| Comércio | R$69,90 | R$196,90 | R$376,90 | R$699,00 |
+| Assistência | R$69,90 | R$196,90 | R$376,90 | R$699,00 |
+| Food | R$89,90 | R$252,90 | R$484,90 | R$899,00 |
+| Computador adicional (rede) | R$19,90 | R$55,90 | R$107,90 | R$199,00 |
+
+Trimestral sai cerca de 6% mais barato, semestral cerca de 10% e o anual por 10 mensalidades (2 meses grátis).
+
+**Cancelamento e devolução:** cancele quando quiser, sem multa e sem carência, pelo WhatsApp ou e-mail do suporte.
+- Até 7 dias após o pagamento: devolução integral (direito de arrependimento, art. 49 do CDC).
+- Depois de 7 dias: devolução = valor pago − (meses usados × preço mensal do plano e dos computadores adicionais); o mês começado conta inteiro.
+- Se os meses usados chegarem ao valor pago, não há devolução nem cobrança de diferença; o plano segue ativo até o fim do período pago.
+- Havendo devolução, o plano pago termina no dia do cancelamento e o sistema volta para o plano Grátis, sem perder os dados. A devolução é feita pela mesma forma de pagamento.
+
+Exemplos:
+- Comércio anual (R$699,00), cancelou 5 dias após pagar: devolução de R$699,00.
+- Base anual (R$499,00), cancelou no 4º mês: 4 × R$49,90 = R$199,60 usados, devolução de R$299,40.
+- Food semestral (R$484,90), cancelou no 2º mês: 2 × R$89,90 = R$179,80 usados, devolução de R$305,10.
+- Comércio anual em rede com 3 computadores (R$699,00 + 2 × R$199,00 = R$1.097,00), cancelou no 6º mês: 6 × R$109,70 = R$658,20 usados, devolução de R$438,80.
+- Assistência trimestral (R$196,90), cancelou no 3º mês: 3 × R$69,90 = R$209,70, sem devolução; usa até o fim do trimestre.
+- Base mensal (R$49,90), cancelou no 20º dia: sem devolução; usa até o fim do mês e não renova.
 
 **Promoção de lançamento:** quem assina um plano pago até 31/12/2026 paga o valor de lançamento para sempre, enquanto a assinatura estiver ativa — sem reajuste.
 
@@ -102,6 +128,9 @@ Não. Os dados ficam no computador ou na rede local do cliente. O backup automá
 **Posso usar em vários computadores ao mesmo tempo?**
 Sim. O plano vale para 1 computador. Para usar em vários computadores na mesma rede, instale o NUAX Entreprise (um Servidor e os demais como Terminal) e pague o valor do plano + R$19,90/mês por computador adicional. A ativação em rede é feita pelo suporte.
 
+**Posso cancelar? Como funciona a devolução?**
+Sim, a qualquer momento, sem multa e sem carência. Até 7 dias após o pagamento, a devolução é integral. Depois disso, devolvemos o valor pago menos os meses usados pelo preço mensal (o mês começado conta inteiro). Exemplo: Base anual de R$499,00 cancelado no 4º mês: 4 × R$49,90 = R$199,60 usados, devolução de R$299,40. Se os meses usados chegarem ao valor pago, não há devolução nem cobrança de diferença.
+
 **Como funciona o período de teste?**
 30 dias completos com todos os módulos do plano escolhido na instalação (Base, Comércio, Assistência ou Food), sem cartão de crédito. Após os 30 dias, se não quiser assinar, o acesso volta para o plano Grátis automaticamente — sem perder o acesso nem os dados. Quem assina ativa a licença do plano escolhido.
 
@@ -116,6 +145,9 @@ Sim. O módulo de Estoque emite alertas automáticos de produtos próximos ao ve
 
 **Controla contas a pagar e receber?**
 Sim. O módulo Financeiro inclui contas a pagar, contas a receber e fluxo de caixa, offline.
+
+**Controla pagamento de funcionários?**
+Sim. No módulo Financeiro você registra adiantamentos, pagamentos de salário, horas extras e bônus de cada funcionário. A comissão é calculada automaticamente pelo percentual definido no cadastro do funcionário, e cada pagamento já entra como conta paga no financeiro. O relatório completo pode ser impresso em cupom (impressora térmica) ou em folha A4.
 
 **Aceita PIX?**
 Sim. O PDV gera o QR Code PIX da chave do lojista na hora da venda, junto com dinheiro, cartão, fiado/crediário e pagamento múltiplo.
