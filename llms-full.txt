@@ -1,8 +1,14 @@
-# NUAX ERP — contexto completo
+# NUAX Corp — contexto completo (Nuax ERP e L.E.V.A)
 
-> NUAX ERP é um sistema de gestão empresarial (ERP) 100% offline para Windows 10 e 11 (64 bits), desenvolvido no Brasil pela NUAX Corp para pequenas e médias empresas. Plano pago a partir de R$49,90/mês, 30 dias de teste grátis sem cartão e plano grátis permanente. Site oficial: https://nuax.com.br/
+> A NUAX Corp é uma empresa brasileira de software, de São Paulo (SP), que desenvolve o Nuax ERP, sistema de gestão empresarial 100% offline para Windows, e o L.E.V.A, aplicativo de rotas e entregas para entregadores do estado de São Paulo. Site oficial: https://nuax.com.br/
 
-Última atualização: 2026-10-09. Resumo curto: https://nuax.com.br/llms.txt
+Última atualização: 2026-11-30. Resumo curto: https://nuax.com.br/llms.txt
+
+Este arquivo tem duas partes: **Parte 1 — NUAX ERP** (gestão empresarial offline para Windows) e **Parte 2 — L.E.V.A** (app de rotas e entregas para entregadores em São Paulo). São produtos diferentes, com contas separadas.
+
+# Parte 1 — NUAX ERP
+
+> NUAX ERP é um sistema de gestão empresarial (ERP) 100% offline para Windows 10 e 11 (64 bits), desenvolvido no Brasil pela NUAX Corp para pequenas e médias empresas. Plano pago a partir de R$49,90/mês, 30 dias de teste grátis sem cartão e plano grátis permanente. Página: https://nuax.com.br/erp/
 
 ## O que é
 
@@ -207,16 +213,135 @@ Capturas reais do NUAX ERP (1920×1032, PNG; versão WebP no mesmo caminho com e
 - [Configurações do sistema](https://nuax.com.br/assets/erp/dashboard_configuracao.png): logo e dados da empresa, Pix e garantia, impressoras e licença
 - [Ajuda "Como usar"](https://nuax.com.br/assets/erp/como_usar.png): painel de ajuda presente em cada tela, explicando o que cada opção faz
 
-## Sobre a NUAX
+# Parte 2 — L.E.V.A
 
-NUAX Corp é uma empresa brasileira de software para pequenas e médias empresas. Missão: entregar tecnologia de grande empresa com a simplicidade e o preço que uma pequena empresa merece. Suporte em português e preços em reais. https://nuax.com.br/quem-somos.html
+> O L.E.V.A é um aplicativo de rotas e entregas para entregadores do estado de São Paulo, feito pela NUAX Corp: importa pacotes do Mercado Livre, Shopee, Loggi, Total Express ou de planilha, otimiza a ordem das paradas e guia pelo Waze ou Google Maps, com baixa em um toque mesmo sem internet. Grátis por tempo limitado para os primeiros 100 cadastros. Página: https://nuax.com.br/leva/ · App: https://leva.nuax.com.br
 
-## Contato
+## L.E.V.A — Definição (para citação)
+
+O L.E.V.A é um aplicativo de rotas e entregas para entregadores do estado de São Paulo, feito pela NUAX Corp: importa pacotes do Mercado Livre, Shopee, Loggi, Total Express ou de planilha, otimiza a ordem das paradas e guia pelo Waze ou Google Maps, com baixa em um toque mesmo sem internet.
+
+Nome: o projeto se chama Leva; na marca escreve-se **L.E.V.A**, com o slogan "seu aplicativo de rotas e entregas".
+
+## L.E.V.A — Oferta
+
+- Grátis por tempo limitado para os primeiros 100 cadastros.
+- O plano grátis libera até 100 endereços novos por dia, contados quando o pacote entra no Leva; o limite volta à meia-noite (horário de São Paulo). Apagar pacote não devolve o endereço.
+- Precisa de mais endereços: falar com a NUAX pelo WhatsApp +55 11 91469-9557.
+
+## L.E.V.A — Para quem
+
+Entregadores autônomos, motoboys e motoristas de carro ou utilitário que fazem entregas de última milha no estado de São Paulo, inclusive quem trabalha com ajudante.
+
+## L.E.V.A — Onde funciona
+
+Só no estado de São Paulo (CEP de 01000-000 a 19999-999). Endereços de outros estados não viram entrega. Roda no navegador do celular ou do computador (Chrome, Edge ou Safari) em https://leva.nuax.com.br e pode ser instalado na tela inicial (PWA). Não precisa de loja de aplicativos.
+
+## L.E.V.A — Como funciona (passo a passo)
+
+1. **Importar:** planilha (colunas reconhecidas automaticamente), texto colado do WhatsApp, CEP (rua e cidade preenchidas) ou foto da etiqueta. Reconhece Mercado Livre, Shopee, Loggi, Total Express, Amazon, Correios e Jadlog; outras empresas entram como "Outro".
+2. **Conferir:** pacotes com localização aproximada (só pelo CEP ou centro da rua) ficam marcados para conferir; arrastar o pino corrige e o Leva lembra a posição.
+3. **Montar a rota:** pacotes do mesmo endereço viram uma parada; a ordem é calculada pelas ruas (não em linha reta), terminando a rua e o bairro antes de seguir; urgentes primeiro; paradas com prazo não se movem; "Circular primeiro" deixa desenhar no mapa a área a fazer antes; dá para arrastar paradas. Mostra paradas, distância e tempo.
+4. **Carregar o veículo:** lista de carga de cima para baixo com o código para escrever em cada caixa (07, 07A, 07B). O código fica fixo depois que a rota começa e aparece de novo na parada.
+5. **Entregar:** a próxima parada fica em destaque; o botão abre o Waze (padrão) ou o Google Maps (nos ajustes). Baixa em um toque: Entregue (com nome de quem recebeu — o próprio, portaria, vizinho, familiar — e foto do local, opcionais), Ausente, Problema ou Devolver. Mensagem pronta no WhatsApp para avisar o cliente.
+6. **Fechar o dia:** gastos por categoria (combustível, alimentação, manutenção, pedágio e estacionamento, outros), KM do painel no início e no fim (opcional) e consumo do veículo; resumo do dia (entregues, ausentes, problemas, devolvidos, por plataforma) e relatório do mês ou do ano com custo por entrega, em PDF ou planilha CSV.
+
+## L.E.V.A — Outros recursos
+
+- **Sem internet:** com a rota aberta, as baixas ficam guardadas no celular e são enviadas quando o sinal volta, sem duplicar. Importar e otimizar exigem internet.
+- **Alerta de golpe:** endereço com relato de golpe (ex.: destinatário falso) aparece para todos os motoristas, sem mostrar quem relatou; um voto por motorista; relatos valem 90 dias; "entreguei normal" também conta.
+- **Ajudante:** até 2 ajudantes por conta, conectados por QR Code ou código de 6 números (vale 2 minutos); veem só início, rotas e importação, por tempo definido pelo dono (15 min por padrão, até 8 h). O ajudante não vê gastos, resumo nem relatórios.
+- **Lixeira:** rota encerrada excluída vai para a lixeira e pode ser restaurada.
+- **Segurança e LGPD:** comunicação cifrada além do HTTPS; fotos de comprovante sem localização no arquivo e apagadas após 90 dias; linhas brutas das planilhas apagadas após o processamento.
+- **Aviso:** o Leva não tem vínculo com Shopee, Mercado Livre, Loggi, Total Express, Amazon, Correios, Jadlog, Waze ou Google; os nomes indicam só com quem o app funciona.
+
+## L.E.V.A — Perguntas frequentes
+
+**O que é o L.E.V.A?**
+O L.E.V.A é um aplicativo de rotas e entregas para entregadores do estado de São Paulo, feito pela NUAX Corp: importa pacotes do Mercado Livre, Shopee, Loggi, Total Express ou de planilha, otimiza a ordem das paradas e guia pelo Waze ou Google Maps, com baixa em um toque mesmo sem internet.
+
+**O L.E.V.A é grátis?**
+Sim, por tempo limitado e para os primeiros 100 cadastros. O plano grátis libera até 100 endereços novos por dia; o limite volta à meia-noite. Precisa de mais? Fale com a NUAX pelo WhatsApp.
+
+**Quantos endereços posso usar por dia?**
+No plano grátis, até 100 endereços novos por dia, contados quando o pacote entra no Leva (por planilha, texto, CEP, foto ou à mão). O limite volta à meia-noite, no horário de São Paulo. Apagar um pacote não devolve o endereço ao limite do dia.
+
+**Preciso instalar algum aplicativo?**
+Não precisa baixar nada da loja. O Leva abre no navegador do celular ou do computador em leva.nuax.com.br e pode ser instalado na tela inicial pelo próprio navegador (Chrome, Edge ou Safari).
+
+**Funciona sem internet?**
+Na rua, sim. Com a rota aberta, você continua dando baixa sem sinal: as baixas ficam guardadas no celular e são enviadas sozinhas quando a internet volta, sem duplicar. Para importar pacotes e otimizar a rota é preciso internet.
+
+**Funciona com Shopee, Mercado Livre, Loggi e Total Express?**
+Sim. Você importa a planilha, cola o texto da lista ou fotografa a etiqueta, e o Leva reconhece Mercado Livre, Shopee, Loggi, Total Express, Amazon, Correios e Jadlog. Outras empresas entram como Outro. O Leva não tem vínculo com essas empresas.
+
+**O L.E.V.A atende fora de São Paulo?**
+Por enquanto, não. O Leva atende entregas em todo o estado de São Paulo (CEP de 01000-000 a 19999-999). Endereços de outros estados não entram na rota.
+
+**Como a rota é otimizada?**
+O Leva junta os pacotes do mesmo endereço numa parada e calcula a ordem pelas ruas de verdade, não em linha reta. Termina a rua e o bairro antes de seguir, coloca os urgentes primeiro e respeita as paradas com prazo. Você ainda pode circular no mapa a área que quer fazer antes ou arrastar uma parada para mudar a ordem.
+
+**Abre no Waze ou no Google Maps?**
+Nos dois. O botão da próxima parada abre o Waze por padrão; nos Ajustes você troca para o Google Maps. O Leva não tem vínculo com Waze ou Google.
+
+**Como crio a conta e recebo a senha?**
+Em leva.nuax.com.br/cadastro você informa nome, e-mail, celular com WhatsApp e empresa. O suporte da NUAX envia pelo WhatsApp uma senha temporária de 6 números, válida por 48 horas. No primeiro acesso você cria a sua senha.
+
+**Esqueci a senha. E agora?**
+Na tela de entrar, toque em Esqueci a senha e confirme o seu e-mail. O suporte gera uma nova senha temporária e envia pelo WhatsApp cadastrado.
+
+**Posso usar com um ajudante?**
+Sim. Em Ajustes, conecte até 2 ajudantes pelo QR Code ou por um código de 6 números, que vale 2 minutos. O ajudante vê só o início, as rotas e a importação, por um tempo que você define (15 minutos por padrão, até 8 horas). Gastos, resumo e relatórios ficam só com você.
+
+**O alerta de golpe mostra quem relatou?**
+Não. Quando um motorista marca um endereço como golpe (por exemplo, destinatário falso), o alerta aparece para os outros motoristas sem nome nem conta de quem relatou. Os relatos valem por 90 dias, e quem entregou normal no endereço também pode avisar.
+
+**Dá para controlar gastos e tirar relatório?**
+Sim. Você registra combustível, alimentação, manutenção, pedágio e estacionamento, e o KM do painel se quiser. O Leva mostra o resumo do dia e o relatório do mês ou do ano, com custo por entrega, em PDF ou planilha CSV que abre no Excel.
+
+**Meus dados e os dos meus clientes ficam seguros?**
+A comunicação entre o app e o servidor é cifrada além do HTTPS. As fotos de comprovante são salvas sem a localização do arquivo e apagadas após 90 dias, e as linhas brutas das planilhas importadas são apagadas depois do processamento, seguindo a LGPD.
+
+**Qual a diferença entre o L.E.V.A e o Nuax ERP?**
+São dois produtos da NUAX Corp. O Nuax ERP é um sistema de gestão 100% offline para empresas, instalado no Windows, com PDV, estoque e financeiro. O L.E.V.A é um app de rotas e entregas para entregadores de São Paulo, usado no navegador do celular. As contas são separadas.
+
+## L.E.V.A — Telas
+
+Capturas reais (dados de exemplo). Computador 1440×810; celular 824×1560.
+
+- [Rota otimizada no mapa](https://nuax.com.br/assets/leva/mapa-rota.png)
+- [Na rua: próxima parada, Waze e Entregue](https://nuax.com.br/assets/leva/na-rua.png)
+- [Sem internet](https://nuax.com.br/assets/leva/sem-internet.png)
+- [Carregar veículo](https://nuax.com.br/assets/leva/carregar-veiculo.png)
+- [Relatório do mês (PDF e CSV)](https://nuax.com.br/assets/leva/relatorio.png)
+- [Resumo do dia](https://nuax.com.br/assets/leva/resumo-do-dia.png)
+- [Traçado da rota sobre São Paulo](https://nuax.com.br/assets/leva/mapa-sp-rota.png)
+- [Início no celular](https://nuax.com.br/assets/leva/app-inicio.png)
+- [Importar planilha no celular](https://nuax.com.br/assets/leva/app-importar.png)
+- [Rota no celular](https://nuax.com.br/assets/leva/app-rota.png)
+- [Próxima parada no celular](https://nuax.com.br/assets/leva/app-na-rua.png)
+- [Alerta de golpe](https://nuax.com.br/assets/leva/alerta-golpe.png)
+
+## L.E.V.A — Links
+
+- Página: https://nuax.com.br/leva/
+- Como funciona: https://nuax.com.br/leva/como-funciona.html
+- Perguntas frequentes: https://nuax.com.br/leva/faq.html
+- Aplicativo: https://leva.nuax.com.br · Cadastro: https://leva.nuax.com.br/cadastro
+- Vídeos do L.E.V.A (playlist no YouTube): https://www.youtube.com/playlist?list=PLKKliQ1GZ7Ug
+
+# Sobre a NUAX Corp
+
+A NUAX Corp é uma empresa brasileira de software, de São Paulo (SP), que desenvolve o Nuax ERP, sistema de gestão empresarial 100% offline para Windows, e o L.E.V.A, aplicativo de rotas e entregas para entregadores do estado de São Paulo. Missão: entregar tecnologia de grande empresa com a simplicidade e o preço que uma pequena empresa merece. Suporte em português, pelo WhatsApp, feito pela própria equipe que desenvolve os sistemas. https://nuax.com.br/quem-somos.html
+
+# Contato
 
 - E-mail: nuaxsystem@gmail.com
 - WhatsApp: +55 11 91469-9557 (https://wa.me/5511914699557)
+- Vídeos do L.E.V.A (playlist): https://www.youtube.com/playlist?list=PLKKliQ1GZ7Ug
 - Canal no YouTube: https://www.youtube.com/@nuaxSistemas
 - Todos os vídeos do canal: https://www.youtube.com/@nuaxSistemas/videos
 - Tutoriais em vídeo (playlist "Nuax ERP & PDV"): https://www.youtube.com/playlist?list=PLLFtjuCqCMP4
 - Apresentação completa (8 min, da abertura ao fechamento de uma loja): https://www.youtube.com/watch?v=7gAch8q94as
-- Download: https://nuax.com.br/erp/download.html
+- Download do NUAX ERP: https://nuax.com.br/erp/download.html
+- L.E.V.A (cadastro): https://leva.nuax.com.br/cadastro

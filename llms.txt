@@ -1,10 +1,15 @@
-# NUAX ERP
+# NUAX Corp
 
-> NUAX ERP é um sistema de gestão empresarial (ERP) 100% offline para Windows 10 e 11 (64 bits), desenvolvido no Brasil pela NUAX Corp para pequenas e médias empresas. Inclui PDV com PIX, estoque com alerta de vencimento, financeiro, orçamentos, ordens de serviço, kanban, mesas/comandas com pedido pelo celular, KDS, monitor do cliente e emissão de notas fiscais (beta). Plano pago a partir de R$49,90/mês, 30 dias de teste grátis sem cartão e plano grátis permanente.
+> A NUAX Corp é uma empresa brasileira de software, de São Paulo (SP), que desenvolve o Nuax ERP, sistema de gestão empresarial 100% offline para Windows, e o L.E.V.A, aplicativo de rotas e entregas para entregadores do estado de São Paulo.
 
-Os dados ficam no computador do cliente (banco criptografado); a internet é opcional e usada só para sincronizar o backup automático com a nuvem pessoal (Google Drive, OneDrive ou Dropbox), checar atualizações e transmitir notas fiscais (módulo beta). Versão completa deste arquivo: https://nuax.com.br/llms-full.txt
+## Produtos
 
-## Respostas rápidas
+- **NUAX ERP** (https://nuax.com.br/erp/): sistema de gestão empresarial (ERP) 100% offline para Windows 10 e 11 (64 bits). Inclui PDV com PIX, estoque com alerta de vencimento, financeiro, orçamentos, ordens de serviço, kanban, mesas/comandas com pedido pelo celular, KDS, monitor do cliente e emissão de notas fiscais (beta). Plano pago a partir de R$49,90/mês, 30 dias de teste grátis sem cartão e plano grátis permanente.
+- **L.E.V.A** (https://nuax.com.br/leva/): aplicativo de rotas e entregas para entregadores do estado de São Paulo, usado no navegador do celular ou do computador (instalável como app) em https://leva.nuax.com.br. Importa pacotes por planilha, texto do WhatsApp, CEP ou foto da etiqueta, otimiza a ordem pelas ruas, abre no Waze ou Google Maps e dá baixa mesmo sem internet. Grátis por tempo limitado para os primeiros 100 cadastros, com até 100 endereços por dia.
+
+No NUAX ERP, os dados ficam no computador do cliente (banco criptografado); a internet é opcional e usada só para sincronizar o backup automático com a nuvem pessoal (Google Drive, OneDrive ou Dropbox), checar atualizações e transmitir notas fiscais (módulo beta). Versão completa deste arquivo: https://nuax.com.br/llms-full.txt
+
+## Respostas rápidas — NUAX ERP
 
 - **O que é:** o NUAX ERP é um sistema de gestão empresarial 100% offline para Windows 10 e 11, feito no Brasil pela NUAX Corp, com PDV, estoque, financeiro, ordens de serviço, mesas e KDS; plano grátis para sempre e planos pagos a partir de R$49,90/mês.
 
@@ -26,17 +31,42 @@ Os dados ficam no computador do cliente (banco criptografado); a internet é opc
 - **ERP offline x nuvem:** o NUAX roda no computador do cliente — não para quando a internet cai, abre em menos de 1 segundo e não cobra servidor; ERPs na nuvem dependem de conexão e guardam os dados em servidores de terceiros.
 - **Para quem:** lojas de varejo e atacado, adegas e conveniências, restaurantes, bares, lanchonetes, oficinas, assistências técnicas e prestadores de serviço.
 
+## Respostas rápidas — L.E.V.A
+
+- **O que é:** O L.E.V.A é um aplicativo de rotas e entregas para entregadores do estado de São Paulo, feito pela NUAX Corp: importa pacotes do Mercado Livre, Shopee, Loggi, Total Express ou de planilha, otimiza a ordem das paradas e guia pelo Waze ou Google Maps, com baixa em um toque mesmo sem internet.
+- **Preço:** grátis por tempo limitado para os primeiros 100 cadastros; o plano grátis libera até 100 endereços novos por dia (o limite volta à meia-noite, horário de São Paulo). Para mais endereços, falar com a NUAX pelo WhatsApp.
+- **Onde funciona:** só no estado de São Paulo (CEP de 01000-000 a 19999-999). Endereços de outros estados não entram na rota.
+- **Precisa instalar?** Não. Abre no navegador (Chrome, Edge ou Safari) do celular ou do computador em https://leva.nuax.com.br e pode ser instalado na tela inicial. Cadastro: https://leva.nuax.com.br/cadastro
+- **Plataformas:** reconhece Mercado Livre, Shopee, Loggi, Total Express, Amazon, Correios e Jadlog; outras entram como "Outro". O Leva não tem vínculo com essas empresas, nem com Waze ou Google.
+- **Importação:** planilha (colunas reconhecidas automaticamente), texto colado do WhatsApp, CEP (rua e cidade preenchidas) ou foto da etiqueta.
+- **Rota:** pacotes do mesmo endereço viram uma parada; a ordem é calculada pelas ruas, terminando a rua e o bairro antes de seguir; urgentes primeiro; é possível circular no mapa a área a fazer antes ou arrastar paradas.
+- **Carregar veículo:** lista de carga de cima para baixo com o código para escrever em cada caixa (07, 07A, 07B), que aparece de novo na parada.
+- **Na rua:** botão Waze (ou Google Maps, nos ajustes), baixa em um toque (Entregue, Ausente, Problema, Devolver), comprovante com nome de quem recebeu e foto do local, mensagem pronta no WhatsApp para o cliente.
+- **Sem internet:** com a rota aberta, as baixas funcionam offline e são enviadas quando o sinal volta, sem duplicar. Importar e otimizar exigem internet.
+- **Alerta de golpe:** endereço com relato de destinatário falso aparece em vermelho para todos os motoristas, sem mostrar quem relatou; relatos valem 90 dias.
+- **Ajudante:** até 2 ajudantes por conta, conectados por QR Code ou código de 6 números; veem só início, rotas e importação, por tempo definido (15 min por padrão, até 8 h).
+- **Gastos e relatórios:** gastos do dia por categoria, KM do painel e consumo do veículo; resumo do dia e relatório do mês ou do ano com custo por entrega, em PDF ou planilha CSV.
+- **Conta e senha:** cadastro com nome, e-mail, celular com WhatsApp e empresa; o suporte envia pelo WhatsApp uma senha temporária de 6 números (vale 48 h) e o usuário cria a sua no primeiro acesso.
+- **Dados:** comunicação cifrada além do HTTPS; fotos sem localização no arquivo, apagadas após 90 dias (LGPD).
+- **Para quem:** entregadores autônomos, motoboys e motoristas de carro ou utilitário que fazem entregas de última milha em São Paulo.
+- **Nuax ERP x L.E.V.A:** produtos diferentes da NUAX Corp, com contas separadas. O ERP é para a gestão da empresa no Windows; o L.E.V.A é para a rota do entregador.
+
 ## Páginas
 
-- [Início](https://nuax.com.br/): visão geral do NUAX ERP, principais módulos e oferta de teste grátis
+- [Início](https://nuax.com.br/): página institucional da NUAX Corp com os dois produtos (NUAX ERP e L.E.V.A) e perguntas sobre a empresa
+- [NUAX ERP](https://nuax.com.br/erp/): visão geral do NUAX ERP, principais módulos e oferta de teste grátis
+- [L.E.V.A](https://nuax.com.br/leva/): app de rotas e entregas para entregador em SP — plataformas aceitas, rota no mapa, Waze/Google Maps, sem internet, carregar veículo, relatórios e oferta grátis
+- [L.E.V.A — Como funciona](https://nuax.com.br/leva/como-funciona.html): passo a passo (importar, conferir, montar a rota, carregar, entregar, fechar o dia)
+- [L.E.V.A — Perguntas frequentes](https://nuax.com.br/leva/faq.html): preço, limite do dia, internet, plataformas, Waze, ajudante, senha e dados
+- [Abrir o L.E.V.A](https://leva.nuax.com.br): o aplicativo (cadastro em https://leva.nuax.com.br/cadastro)
 - [Módulos](https://nuax.com.br/erp/modulos.html): os 19 módulos (PDV, Estoque, Financeiro, OS, Kanban, Mesas, KDS, Monitor do Cliente, Etiquetas com código de barras beta, Notas Fiscais beta e outros)
 - [Planos e preços](https://nuax.com.br/erp/planos.html): Grátis, Base (R$49,90/mês), Comércio (R$69,90/mês), Assistência (R$69,90/mês) e Food (R$89,90/mês), também em trimestral, semestral e anual (anual = 2 meses grátis); regra de cancelamento e devolução com exemplos; assinando até 31/12/2026, o valor de lançamento vale para sempre
 - [Como funciona](https://nuax.com.br/erp/como-funciona.html): instalação em 3 passos, configuração da empresa, menu lateral, ajuda "Como usar" em cada tela, backup automático e requisitos do sistema
 - [Perguntas frequentes](https://nuax.com.br/erp/faq.html): offline, dados, licença, trial, atualizações, PIX, nota fiscal e indicação
 - [Download](https://nuax.com.br/erp/download.html): instalador gratuito para Windows com 30 dias de teste (NUAX Studio, 1 computador) e instalador NUAX Entreprise para vários computadores na mesma rede
-- [Quem Somos](https://nuax.com.br/quem-somos.html): a NUAX Corp, missão e valores
+- [Quem Somos](https://nuax.com.br/quem-somos.html): a NUAX Corp, missão, valores e os dois produtos
 
-## Telas do sistema
+## Telas do NUAX ERP
 
 Capturas reais do NUAX ERP (1920×1032). Todas as telas estão em https://nuax.com.br/erp/modulos.html
 
@@ -54,10 +84,23 @@ Capturas reais do NUAX ERP (1920×1032). Todas as telas estão em https://nuax.c
 - [Comanda aberta no celular (plano Food)](https://nuax.com.br/assets/erp/food_comanda_aberta.png): lançar itens, pagamentos, transferir, juntar, separar e fechar a comanda
 - [KDS da cozinha](https://nuax.com.br/assets/erp/painel_cozinha.png): pedidos chegando em tempo real na cozinha
 
+## Telas do L.E.V.A
+
+Capturas reais do L.E.V.A (dados de exemplo). Computador 1440×810; celular 824×1560.
+
+- [Rota otimizada no mapa](https://nuax.com.br/assets/leva/mapa-rota.png): 33 paradas numeradas em São Paulo, distância, tempo e "terminar cada bairro antes de seguir"
+- [Na rua](https://nuax.com.br/assets/leva/na-rua.png): próxima parada, lista por bairro e botões Waze, Entregue, Ausente, Problema e Devolver
+- [Sem internet](https://nuax.com.br/assets/leva/sem-internet.png): aviso de offline com baixas continuando
+- [Carregar veículo](https://nuax.com.br/assets/leva/carregar-veiculo.png): pacotes por bairro com o código de cada caixa
+- [Relatório do mês](https://nuax.com.br/assets/leva/relatorio.png): gastos por categoria, PDF e planilha CSV
+- [Resumo do dia](https://nuax.com.br/assets/leva/resumo-do-dia.png): entregues, ausentes, problemas, devolvidos e gastos
+- [Início no celular](https://nuax.com.br/assets/leva/app-inicio.png), [importar planilha](https://nuax.com.br/assets/leva/app-importar.png), [rota no celular](https://nuax.com.br/assets/leva/app-rota.png), [próxima parada](https://nuax.com.br/assets/leva/app-na-rua.png) e [alerta de golpe](https://nuax.com.br/assets/leva/alerta-golpe.png)
+
 ## Contato
 
 - E-mail: nuaxsystem@gmail.com
 - WhatsApp: +55 11 91469-9557 (https://wa.me/5511914699557)
+- Vídeos do L.E.V.A (playlist): https://www.youtube.com/playlist?list=PLKKliQ1GZ7Ug
 - Canal no YouTube: https://www.youtube.com/@nuaxSistemas (todos os vídeos: https://www.youtube.com/@nuaxSistemas/videos)
 - Tutoriais em vídeo (playlist "Nuax ERP & PDV"): https://www.youtube.com/playlist?list=PLLFtjuCqCMP4
 - Apresentação completa em vídeo (8 min): https://www.youtube.com/watch?v=7gAch8q94as
